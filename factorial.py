@@ -34,4 +34,5 @@ class FactorialTestCase (unittest.TestCase):
     def test_thirty_two(self):
         res = factorial(32)
         self.assertEqual(res, 263130836933693530167218012160000000)
+
         
