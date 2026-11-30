@@ -30,3 +30,5 @@ class FibonacchiTestCase (unittest.TestCase):
     def test_thirty_two(self):
         res = fibonacchi(17)
         self.assertEqual(res, 2584)
+
+        
